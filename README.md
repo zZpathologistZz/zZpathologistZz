@@ -73,3 +73,10 @@ My goal is to build useful solutions, deepen my technical understanding, and con
 ---
 
 *There is always something new to understand.*
+
+## 📬 Let's Connect
+
+I'm open to technical discussions, collaboration, professional opportunities, and exchanging ideas.
+
+[![Email](https://img.shields.io/badge/Email-abdozenzoun%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abdozenzoun@gmail.com)
+
